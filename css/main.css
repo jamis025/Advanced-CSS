@@ -1,4 +1,5 @@
 @import url('components/theme-toggle.css') layer(components);
+@import url("./components/icons.css");
 <details class="theme-menu">
     <summary class="theme-control">
         <span class="visually-hidden">Color scheme</span>
