@@ -1,1 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BYU-Idaho Reimagined | Student Coursework</title>
+  <!-- Shared course stylesheet -->
+  <link rel="stylesheet" href="../../css/main.css" />
+  <!-- Page-local stylesheet for BYUI brand tokens & layout -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
+  <!-- Required Student-Work Disclaimer Banner -->
+  <aside class="coursework-banner" aria-label="Coursework disclaimer">
+    <p>
+      <strong>Student Coursework Project:</strong> Unofficial redesign created for a web design capstone. Not affiliated with or endorsed by Brigham Young University–Idaho.
+    </p>
+  </aside>
+
+  <!-- Primary Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="BYU-Idaho Reimagined Home">
+        <!-- Replace src with official approved logo asset from byui.edu/branding/logos -->
+        <img 
+          src="https://byui.edu" 
+          alt="BYU-Idaho Monogram" 
+          width="76" 
+          height="44"
+          class="brand-logo"
+        />
+        <span class="brand-name">Brigham Young University–Idaho</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#student-life">Student Life</a></li>
+          <li><a href="#costs-aid">Costs &amp; Aid</a></li>
+          <li><a href="#campus-news">News</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span class="theme-label">Theme</span>
+        </button>
+        <a href="#admissions" class="btn btn-primary">Apply Free</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Band -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Rexburg, Idaho</p>
+          <h1 id="hero-heading">Christ-Centered. Student-Focused.</h1>
+          <p class="hero-lead">
+            Build real-world skills, deep faith, and lifelong leadership through teaching-focused mentorship and affordable education.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#admissions" class="btn btn-primary">Start Free Application</a>
+            <a href="#academics" class="btn btn-secondary">Explore 100+ Majors</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <figure class="hero-card">
+            <img 
+              src="https://byui.edu" 
+              alt="BYU-Idaho mascot and student connecting on campus" 
+              width="800" 
+              height="324"
+            />
+            <figcaption><strong>93% of graduates</strong> say they would choose BYU–Idaho again.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-links-band" aria-label="Quick student actions">
+      <div class="container">
+        <ul class="quick-grid">
+          <li><a href="#admissions" class="quick-card">Admissions &amp; Deadlines</a></li>
+          <li><a href="#academics" class="quick-card">Academic Catalog</a></li>
+          <li><a href="#costs-aid" class="quick-card">Tuition &amp; Scholarships</a></li>
+          <li><a href="#student-life" class="quick-card">Housing &amp; Campus Tours</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="academics" class="content-band" aria-labelledby="academics-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="academics-heading">Education Designed to Take You Further</h2>
+          <p>Small classes, faculty mentoring, and hands-on projects prepare you for careers and graduate programs.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <h3>Develop Discipleship</h3>
+            <p>Grow in faith, integrity, and Christlike service alongside peers who share your values.</p>
+            <a href="#student-life" class="text-link">Explore Campus Life &rarr;</a>
+          </article>
+
+          <article class="card" id="admissions">
+            <h3>Simple, Free Application</h3>
+            <p>Complete your application in minutes with zero application fees and no required essays.</p>
+            <a href="#top" class="text-link">Review Requirements &rarr;</a>
+          </article>
+
+          <article class="card" id="costs-aid">
+            <h3>High Economic Value</h3>
+            <p>Keep student debt low with affordable tuition rates and dedicated freshman and returned-missionary scholarships.</p>
+            <a href="#top" class="text-link">Estimate Costs &amp; Aid &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="campus-news" class="content-band alt-surface" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="news-heading">Campus Highlights &amp; Events</h2>
+          <p>Discover upcoming concerts, student achievements, and outdoor recreation in Southeast Idaho.</p>
+        </div>
+
+        <div class="news-grid" id="student-life">
+          <article class="news-card">
+            <span class="badge">Campus Events</span>
+            <h3>Spring Concert at the BYU–Idaho Center</h3>
+            <p>Join students and the Rexburg community for live music this spring semester.</p>
+          </article>
+
+          <article class="news-card">
+            <span class="badge">Career-Ready</span>
+            <h3>Faculty Mentorship Leads to Top Grad Programs</h3>
+            <p>One-on-one guidance helps students unlock competitive business and STEM opportunities.</p>
+          </article>
+
+          <article class="news-card">
+            <span class="badge">Southeast Idaho</span>
+            <h3>Explore Epic Outdoor Recreation</h3>
+            <p>Enjoy rock climbing, kayaking, hiking, and winter sports minutes from campus.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-heading">Welcome Center</h2>
+        <address>
+          101 E. Viking Drive<br />
+          Rexburg, ID 83460<br />
+          <a href="tel:+12084961411">208-496-1411</a>
+        </address>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Campus Resources</h2>
+        <ul class="footer-links">
+          <li><a href="#academics">Weekly Devotionals</a></li>
+          <li><a href="#student-life">Campus Map &amp; Tours</a></li>
+          <li><a href="#costs-aid">Financial Aid Office</a></li>
+          <li><a href="../../index.html">&larr; Back to Portfolio Catalog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-disclaimer">
+        <h2 class="footer-heading">About This Page</h2>
+        <p>
+          Created as a Unit 7 web design capstone project. All university trademarks belong to Brigham Young University–Idaho.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const root = document.documentElement;
+    const savedTheme = localStorage.getItem('theme');
+
+    if (savedTheme) {
+      root.setAttribute('data-theme', savedTheme);
+      toggleBtn.setAttribute('aria-pressed', savedTheme === 'dark');
+    }
+
+    toggleBtn.addEventListener('click', () => {
+      const isDark = root.getAttribute('data-theme') === 'dark';
+      const nextTheme = isDark ? 'light' : 'dark';
+      root.setAttribute('data-theme', nextTheme);
+      localStorage.setItem('theme', nextTheme);
+      toggleBtn.setAttribute('aria-pressed', nextTheme === 'dark');
+    });
+  </script>
+</body>
+</html>
