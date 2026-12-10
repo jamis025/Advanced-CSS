@@ -1,0 +1,20 @@
+:root {
+  --byui-blue: #006eb6;
+  --byui-blue-dark: #004c80;
+  --surface-bg: #ffffff;
+  --surface-alt: #f4f6f8;
+  --text-main: #1a1d20;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface-bg: #11161d;
+    --surface-alt: #1a222d;
+    --text-main: #f0f4f8;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--byui-blue);
+  outline-offset: 3px;
+}
