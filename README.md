@@ -18,3 +18,4 @@ every push to main. The site now supports dark mode and the color tokens now liv
 - [Resume](resume.html)
 - [Contact](contact.html)
 - [Motion](unit-6/motion/index.html)
+- [Final](unit-7/reimagined-home/index.html)
